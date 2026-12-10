@@ -1,0 +1,6 @@
+{
+  "name": "ELVORA - Restaurant Management Software",
+  "description": "Modern, professional, fully responsive Restaurant Management System named ELVORA with POS, KDS, inventory, finance, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
